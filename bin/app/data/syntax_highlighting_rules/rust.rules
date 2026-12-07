@@ -1,0 +1,125 @@
+[
+	{
+		"type" : "quotation",
+		"range" : {
+			"start" : "b?r#*\"",
+			"end" : "\"#*"
+		},
+		"priority" : true
+	},
+	{
+		"type" : "quotation",
+		"patterns" : [ "\"(?:[^\"]|\\\\.)*\"", "b\"(?:[^\"]|\\\\.)*\"", "'(?:[^'\\\\]|\\\\.)'" ],
+		"priority" : true
+	},
+	{
+		"type" : "comment",
+		"patterns" : [ "//[^\n]*" ],
+		"priority" : true
+	},
+	{
+		"type" : "comment",
+		"range" : {
+			"start" : "/\\*",
+			"end" : "\\*/"
+		},
+		"priority" : true
+	},
+	{
+		"type" : "function",
+		"patterns" : [ "\\b[A-Za-z0-9_]+(?=\\()", "\\b[A-Za-z0-9_]+!(?=\\()" ]
+	},
+	{
+		"type" : "keyword",
+		"patterns" : [
+			"\\bas\\b",
+			"\\basync\\b",
+			"\\bawait\\b",
+			"\\bbreak\\b",
+			"\\bconst\\b",
+			"\\bcontinue\\b",
+			"\\bcrate\\b",
+			"\\bdyn\\b",
+			"\\belse\\b",
+			"\\benum\\b",
+			"\\bextern\\b",
+			"\\bfalse\\b",
+			"\\bfn\\b",
+			"\\bfor\\b",
+			"\\bif\\b",
+			"\\bimpl\\b",
+			"\\bin\\b",
+			"\\blet\\b",
+			"\\bloop\\b",
+			"\\bmatch\\b",
+			"\\bmod\\b",
+			"\\bmove\\b",
+			"\\bmut\\b",
+			"\\bpub\\b",
+			"\\bref\\b",
+			"\\breturn\\b",
+			"\\bself\\b",
+			"\\bSelf\\b",
+			"\\bstatic\\b",
+			"\\bstruct\\b",
+			"\\bsuper\\b",
+			"\\btrait\\b",
+			"\\btrue\\b",
+			"\\btype\\b",
+			"\\bunsafe\\b",
+			"\\buse\\b",
+			"\\bwhere\\b",
+			"\\bwhile\\b",
+			"\\bunion\\b",
+			"\\babstract\\b",
+			"\\bbecome\\b",
+			"\\bbox\\b",
+			"\\bdo\\b",
+			"\\bfinal\\b",
+			"\\bmacro\\b",
+			"\\boverride\\b",
+			"\\bpriv\\b",
+			"\\btry\\b",
+			"\\btypeof\\b",
+			"\\bunsized\\b",
+			"\\bvirtual\\b",
+			"\\byield\\b"
+		]
+	},
+	{
+		"type" : "type",
+		"patterns" : [
+			"\\bbool\\b",
+			"\\bchar\\b",
+			"\\bstr\\b",
+			"\\bf32\\b",
+			"\\bf64\\b",
+			"\\bi8\\b",
+			"\\bi16\\b",
+			"\\bi32\\b",
+			"\\bi64\\b",
+			"\\bi128\\b",
+			"\\bisize\\b",
+			"\\bu8\\b",
+			"\\bu16\\b",
+			"\\bu32\\b",
+			"\\bu64\\b",
+			"\\bu128\\b",
+			"\\busize\\b",
+			"\\bString\\b",
+			"\\bVec\\b",
+			"\\bOption\\b",
+			"\\bResult\\b",
+			"\\bBox\\b",
+			"'[A-Za-z_][A-Za-z0-9_]*"
+		]
+	},
+	{
+		"type" : "directive",
+		"patterns" : [ "#!?\\[[^\\]\\n]*\\]" ]
+	},
+	{
+		"type" : "number",
+		"patterns" : [ "\\b(?:0[xX][0-9a-fA-F_]+|0[oO][0-7_]+|0[bB][01_]+|[0-9][0-9_]*(?:\\.[0-9_]+)?(?:[eE][+-]?[0-9]+)?)(?:[iu](?:8|16|32|64|128|size)|f32|f64)?\\b" ]
+	}
+]
